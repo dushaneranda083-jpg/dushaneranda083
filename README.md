@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm DUSHAN ERANDA BANDARA</h1>
+<h1 align="center">Hi 👋, I'm Dushan Eranda Bandara</h1>
 <h3 align="center">Study at Rajarata University of Sri Lanka</h3>
 
 - 🌱 I’m currently learning **C++,HTML,CSS,PHP,MYSQL**
